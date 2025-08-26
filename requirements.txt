@@ -1,0 +1,17 @@
+# Core numerical libraries
+numpy==1.24.3
+scipy==1.10.1
+mpmath==1.3.0
+
+# Visualization
+matplotlib==3.7.1
+seaborn==0.12.2
+plotly==5.14.1
+
+# Jupyter support
+notebook==6.5.4
+ipywidgets==8.0.6
+jupyterlab==3.6.3
+
+# Additional tools
+pandas==2.0.2
